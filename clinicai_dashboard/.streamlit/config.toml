@@ -1,0 +1,15 @@
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f5f7fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1f2937"
+font = "sans serif"
+
+dataframeBorderColor = "#D9E2EC"
+dataframeHeaderBackgroundColor = "#EAF0F7"
+dataframeHeaderTextColor = "#243449"
+
+[server]
+headless = true

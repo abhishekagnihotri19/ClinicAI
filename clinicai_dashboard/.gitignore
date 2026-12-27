@@ -1,0 +1,74 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Database files and backups
+*.sql
+*.dump
+*.bak
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.n8n/backups/*.json
+
+.n8n/backups/*.backup
+
+.n8n/backups/*.sql
+
+.n8n/n8n_data/
+
+.n8n/n8n_data_backup*/
+
+.n8n/n8n_data/database.sqlite
+
+.n8n/n8n_data/config
+
+.n8n/n8n_data/*.log
+
+# n8n live data
+n8n/n8n_data/
+n8n/n8n_data_backup*/
+n8n/n8n_data_backup_*/
+
+# Database files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.journal
+*.backup
+*.sql
+
+# Logs
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+venv/
+.venv/
